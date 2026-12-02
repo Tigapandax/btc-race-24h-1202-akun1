@@ -1,8 +1,8 @@
 # BTC Race 24h Bot
 
 ![competition](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Tigapandax/btc-race-24h-akun1/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Tigapandax/btc-race-24h-akun1/reward.svg)
+![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Tigapandax/btc-race-24h-1202-akun1/rank.svg)
+![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Tigapandax/btc-race-24h-1202-akun1/reward.svg)
 
 Entry for the make.fun bounty [Race a BTC trading bot live for 24 hours](https://make.fun/bounty/btc-race-24h-20261201-1800).
 
